@@ -48,4 +48,4 @@ This repository contains the tasks completed as part of the InternNova Artificia
 - Duration: 5 November – 16 December 2026
 
 ## Author
-Akshaya
+Sravani
